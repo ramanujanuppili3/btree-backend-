@@ -1,0 +1,6 @@
+{
+  "name": "The Spiritual Tree",
+  "description": "Interactive B-Tree Studio for exploring and editing contemplative hierarchies with a real REST API and JWT authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
